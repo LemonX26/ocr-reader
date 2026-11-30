@@ -1,0 +1,10 @@
+target/
+.settings/
+.project
+.classpath
+*.log
+tessdata/
+files/out/
+files/in/*.jpg
+files/in/*.png
+!files/in/anchors/*.png

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlConfiguration>
+    <!-- Sibling to <regions>, mapped to XmlConfiguration.perspectiveConfig -->
+    <!-- Replace empty positionX/positionY with integer pixel coordinates from IMG_5254.jpg before running -->
+    <perspectiveConfig targetWidth="2560" targetHeight="1440" margin="150">
+        <topLeft pattern="AnchorTL.png" positionX="950" positionY="470" radius="450"/>
+        <topRight pattern="AnchorTR.png" positionX="5550" positionY="465" radius="450"/>
+        <bottomRight pattern="AnchorBR.png" positionX="5470" positionY="3008" radius="450"/>
+        <bottomLeft pattern="AnchorBL.png" positionX="1195" positionY="3115" radius="450"/>
+    </perspectiveConfig>
+
+    <regions>
+        <!-- Keep roiGrid blocks commented out during perspective rectification testing.
+             Uncomment and recalibrate coordinates on the 2560x1440 02_RECTIFIED_*.png image. -->
+
+        <!-- Upper Table -->
+        
+        <roiGrid>
+            <gridName>UpperTableChemicalElements</gridName>
+            <anchor pattern="AnchorUpperTable.png" positionX="1125" positionY="210" radius="30"/>
+            <startX>1125</startX>
+            <startY>250</startY>
+
+            <cellWidth>125</cellWidth>
+            <cellHeight>36</cellHeight>
+            <xSpacing>130</xSpacing>
+            <ySpacing>40</ySpacing>
+            <maxRows>6</maxRows>
+
+            <columns>
+                <column>C</column>
+                <column>Si</column>
+                <column>Mn</column>
+                <column>P</column>
+                <column>S</column>
+                <column>Cu</column>
+                <column>Ni</column>
+                <column>Cr</column>
+                <column>As</column>
+                <column>Sn</column>
+                <column>Nb</column>
+            </columns>
+        </roiGrid>
+        
+
+        <!-- Lower Table -->
+      
+        <roiGrid>
+            <gridName>LowerTableChemicalElements</gridName>
+            <anchor pattern="AnchorLowerTable.png" positionX="201" positionY="716" radius="30"/>
+            <startX>201</startX>
+            <startY>760</startY>
+
+            <cellWidth>125</cellWidth>
+            <cellHeight>36</cellHeight>
+            <xSpacing>130</xSpacing>
+            <ySpacing>40</ySpacing>
+            <maxRows>6</maxRows>
+
+            <columns>
+                <column>V</column>
+                <column>Al</column>
+                <column>Ti</column>
+                <column>Mo</column>
+                <column>B</column>
+                <column>W</column>
+                <column>Zr</column>
+                <column>Ca</column>
+                <column>SolAl</column>
+                <column>Pb</column>
+                <column>La</column>
+                <column>Ce</column>
+                <column>Bi</column>
+                <column>Sb</column>
+                <column>H</column>
+                <column>O</column>
+                <column>N</column>
+            </columns>
+        </roiGrid>
+        
+    </regions>
+</xmlConfiguration>

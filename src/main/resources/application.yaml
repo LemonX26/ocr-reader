@@ -1,0 +1,15 @@
+ocr:
+  debug:
+    save-cuts: true
+    save-preprocessed: true
+  paths:
+    project-root: "C:/Users/Z006PGOO/Desktop/BackUp/Eclipse/workspaces/1.0/OCR-reader/image-data-extractor"
+    xml-config: "${ocr.paths.project-root}/src/main/resources/config.xml"
+    anchors-dir: "${ocr.paths.project-root}/files/in/anchors"
+    source-image: "${ocr.paths.project-root}/files/in/IMG_5254.jpg"
+    debug-cuts-dir: "${ocr.paths.project-root}/files/out/debug_cuts"
+    debug-preprocessed-dir: "${ocr.paths.project-root}/files/out/debug_preprocessed"
+    # Docelowa, stała rozdzielczość używana przez OCR (szerokość i wysokość)
+  target-resolution:
+     width: 5712
+     height: 4284

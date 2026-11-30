@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlConfiguration>
+    <!-- Konfiguracja punktu odniesienia do prostowania obrazu -->
+    <regions>
+        <roiGrid>
+        	<gridName>UpperTableChemicalElements</gridName>
+        	<anchor pattern="AnchorUpperTable.png" positionX="2865" positionY="595" radius="200"></anchor>
+            
+            <startX>2864</startX> <!-- for IMG_5254 -->
+            <startY>695</startY>
+            
+            <!-- Parametry siatki -->
+            <cellWidth>225</cellWidth>
+            <cellHeight>75</cellHeight>
+            <xSpacing>245</xSpacing>
+            <ySpacing>92</ySpacing>
+            <maxRows>6</maxRows>
+            
+            <columns>
+                <column>C</column>
+			    <column>Si</column>
+			    <column>Mn</column>
+			    <column>P</column>
+			    <column>S</column>
+			    <column>Cu</column>
+			    <column>Ni</column>
+			    <column>Cr</column>
+			    <column>As</column>
+			    <column>Sn</column>
+			    <column>Nb</column>
+            </columns>
+        </roiGrid>
+
+        <!-- Lower Table -->
+        <roiGrid>
+            <gridName>LowerTableChemicalElements</gridName>
+            <anchor pattern="AnchorLowerTable.png" positionX="108" positionY="242" radius="200"/>
+            <startX>1029</startX>
+            <startY>205</startY>
+
+            <!-- Parametry siatki -->
+            <cellWidth>245</cellWidth>
+            <cellHeight>90</cellHeight>
+            <xSpacing>250</xSpacing>
+            <ySpacing>95</ySpacing>
+            <maxRows>6</maxRows>
+
+            <columns>
+                <column isValidator="true">LowerTrialsValues</column>
+                <column>V</column>
+                <column>Al</column>
+                <column>Ti</column>
+                <column>Mo</column>
+                <column>B</column>
+                <column>W</column>
+                <column>Zr</column>
+                <column>Ca</column>
+                <column>SolAl</column>
+                <column>Pb</column>
+                <column>La</column>
+                <column>Ce</column>
+                <column>Bi</column>
+                <column>Sb</column>
+                <column>H</column>
+                <column>O</column>
+                <column>N</column>
+            </columns>
+        </roiGrid>
+    </regions>
+</xmlConfiguration>
